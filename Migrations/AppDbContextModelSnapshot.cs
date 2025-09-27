@@ -164,9 +164,12 @@ namespace Api.Migrations
 
                     b.Property<string>("Symbol")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(450)");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("Symbol")
+                        .IsUnique();
 
                     b.ToTable("Stocks");
                 });
@@ -200,13 +203,13 @@ namespace Api.Migrations
                     b.HasData(
                         new
                         {
-                            Id = "61ccb02c-6ced-488e-ae8d-4017364cb2ec",
+                            Id = "fab0e314-b34d-4872-9e31-d5f08b028389",
                             Name = "Admin",
                             NormalizedName = "ADMIN"
                         },
                         new
                         {
-                            Id = "c45f1f17-6d31-4074-84d9-35e550101bd0",
+                            Id = "824a8483-92ba-4b21-bb3a-2475d32da3f9",
                             Name = "User",
                             NormalizedName = "USER"
                         });

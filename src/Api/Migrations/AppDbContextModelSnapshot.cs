@@ -248,13 +248,13 @@ namespace Api.Migrations
                     b.HasData(
                         new
                         {
-                            Id = "d3e0acf1-9487-40eb-a4d7-b8c821512690",
+                            Id = "8D12FA6F-9B3A-4AFC-9E35-47DCEF1B1111",
                             Name = "Admin",
                             NormalizedName = "ADMIN"
                         },
                         new
                         {
-                            Id = "279b0250-0f2f-4bcc-941d-e54f6c42800b",
+                            Id = "B9B07E7A-4BB0-4BD9-AEB6-242D2D4B2222",
                             Name = "User",
                             NormalizedName = "USER"
                         });
